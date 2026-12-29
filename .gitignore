@@ -1,0 +1,15 @@
+node_modules/
+dist/
+public/app.js
+public/app.css
+public/index.html
+data/cache/
+data/sessions/
+data/meta/
+data/.secret
+data/.admin
+output/
+*.tmp
+.env
+.env.local
+*.log

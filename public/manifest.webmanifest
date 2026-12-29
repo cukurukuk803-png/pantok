@@ -1,0 +1,28 @@
+{
+  "name": "Pantok \u00b7 Video & Cerita",
+  "short_name": "Pantok",
+  "description": "Short videos, big world. TikTok, drama, and social media in one place.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101113",
+  "theme_color": "#101113",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Temukan",
+      "url": "/#discover"
+    },
+    {
+      "name": "Koleksi",
+      "url": "/#profile"
+    }
+  ]
+}
